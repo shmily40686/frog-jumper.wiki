@@ -1,4 +1,4 @@
-``# JS Project Proposal: Frog Jumper
+# JS Project Proposal: Frog Jumper
 
 ### Background
 
