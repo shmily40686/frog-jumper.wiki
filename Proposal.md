@@ -2,7 +2,7 @@
 
 ### Background
 
-This will be a game that may seem like a combination of the Google dino jumping game and Frogger. My idea is to have random obstacles coming from one side of the screen to the other. The frog will be able to jump to avoid the obstacles. A player will earn a score relative to how long they survive without hitting an object.
+This will be a game that may seem like a combination of the Google dino jumping game and Frogger. My idea is to have random obstacles coming from one side of the screen to the other. The frog will be able to jump to avoid the obstacles. A player will earn a score based on how many beans they collect along the way.
 
 ### Functionality & MVP
 
@@ -15,7 +15,7 @@ In addition, this project will include:
  * An About modal describing the game and how to play
  * A production README
 
-Frog Jumper will have only one screen. There will be links for my profiles at the bottom of the page and the about link will be in the top corner. The frog will be in the bottom left of the screen and objects will come from one side to the other.
+Frog Jumper will have only one screen. There will be links for my profiles at the top of the page and the about link will be next to the title. The frog will be in the bottom left of the screen and objects will come from one side to the other.
 
 ### Architecture and Technologies
 
@@ -34,11 +34,10 @@ Day 2: Dedicate this day to learning the canvas API. Build out the obstacle obje
  * Create obstacles using canvas and control their movement
  * Create frog object
 
-Day 3: Add logic to detect collisions. Allow frog to move depending on user input. Add Github, LinkedIn, and About links. Populate About modal. Add logic for score and hi score. Add Retry logic. Goals for the day:
+Day 3: Add logic to detect collisions. Allow frog to move depending on user input. Add Github, LinkedIn, and About links. Populate About modal. Add logic for score. Add Retry logic. Goals for the day:
  * End game when frog hits object
  * Move frog when player hits spacebar
- * Increment score as time continues
- * Make obstacles and frog look better (css or image)
+ * Increment score as player touches beans
  * Use appropriate fonts for text
  * Add logos for LinkedIn and Github
 
